@@ -14,15 +14,11 @@ Asisten virtual ini berbasis *Retrieval-Augmented Generation (RAG)* yang dibangu
 - **Vector Database:** DataStax Astra DB
 
 ## Arsitektur Sistem
-![Workflow Canvas](assets/workflow-canvas.png)
-
-1. **Flow 1 (Knowledge Ingestion):**
-   `Read File (PDF)` $\rightarrow$ `Split Text (Chunk Size: 1000, Overlap: 200)` $\rightarrow$ `Astra DB (Vector Store - 3072 dim)`
-2. **Flow 2 (Query & Response Generation):**
-   `Chat Input` $\rightarrow$ `Astra DB (Semantic Search)` $\rightarrow$ `Parser` $\rightarrow$ `Prompt Template` $\rightarrow$ `Language Model (Gemini)` $\rightarrow$ `Chat Output`
+![Workflow Canvas]
+<img width="1915" height="956" alt="Screenshot 2026-12-14 235145" src="https://github.com/user-attachments/assets/e8cfc989-3f4f-4e76-bc52-2c7cf401d626" />
 
 ## Kira-kira beginilah Contoh Hasil di Playground
-![Playground Demo](assets/playground-demo.png)
+<img width="1898" height="1039" alt="Screenshot 2026-12-14 235115" src="https://github.com/user-attachments/assets/39565bc0-8780-4613-9802-9f79238c6754" />
 
 ## Cara Menjalankan Proyeknya Secara Lokal
 1. Instal dan jalankan **Langflow** di komputer lokal (`langflow run`).
